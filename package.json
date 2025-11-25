@@ -7,7 +7,11 @@
   "author": "",
   "type": "module",
   "main": "eslint.config.js",
+  "homepage": "https://nishantt98.github.io/github-deploy",
+
   "scripts": {
+   "predeploy":"npm run build",
+   "deploy":"gh-pages -d build",
     "dev": "vite",
     "build": "vite build",
     "lint": "eslint .",
